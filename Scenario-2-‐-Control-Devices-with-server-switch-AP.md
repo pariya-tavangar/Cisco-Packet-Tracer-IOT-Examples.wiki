@@ -3,10 +3,11 @@
 # Scenario 2
 ## ▶ Control Devices with server+switch+accesspoint
 
-#### 🛠 Components: Server, switch, accesspoint, four devices, one pc
+### 🛠 Components
+Server, switch, accesspoint, four devices, one pc
 
 
-##### 📝 Procedure :
+### 📝 Procedure
 * 1- (FastEthernet) connect devices to the switch with cable <br/>
 * 2- (Wireless) copy accesspoint SSID and paste on other wireless evices <br/>
 * 3-  Set Ip for server | server> config> fastethernet | e.g. 192.168.1.1  <br/>
