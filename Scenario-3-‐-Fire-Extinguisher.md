@@ -3,10 +3,10 @@
 # Scenario 3
 ## ▶ Fire Extinguisher
 
-### 🛠 Components: <br/> 
+### 🛠 Components <br/> 
 Home Gateway, six devices(siren-smoke detector-parking-window-fire sprinkler-fan), car, one smartphone
 
-### 📝 Procedure :
+### 📝 Procedure
 * 1- Connect Devices with fastethernet or wireless <br/>
 * 2- Enable dhcp on every device | device> config> settings <br/>
 * 3- Enable homegateway option | device> config> settings> Iot server <br/>
