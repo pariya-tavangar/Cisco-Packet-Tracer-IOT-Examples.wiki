@@ -3,7 +3,8 @@
 # Scenario 3
 ## ▶ Fire Extinguisher
 
-#### 🛠 Components: Home Gateway, six devices(siren-smoke detector-parking-window-fire sprinkler-fan), car, one smartphone
+#### 🛠 Components: <br/> 
+Home Gateway, six devices(siren-smoke detector-parking-window-fire sprinkler-fan), car, one smartphone
 
 ##### 📝 Procedure :
 * 1- Connect Devices with fastethernet or wireless <br/>
