@@ -1,1 +1,0 @@
-## Wanna try your own ideas? [click here](https://github.com/pariya-tavangar/Cisco-Packet-Tracer-IOT-Examples/blob/a51e3431bab9c02b5d55dbeb1ea4a48e76a74136/scenario-1-%20control%20devices%20with%20home%20gateway.pkt)
