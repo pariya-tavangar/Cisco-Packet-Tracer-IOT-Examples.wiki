@@ -2,9 +2,10 @@
 # Scenario 1
 ## ▶ Control Devices With Home Gateway
 
-#### 🛠 Components: home gateway, four devices, one smartphone
+### 🛠 Components
+home gateway, four devices, one smartphone
 
-##### 📝 Procedure: 
+### 📝 Procedure
 * 1- Connect Devices with fastethernet <br/>
 * 2- enable dhcp on every device (via config menu) <br/>
 * 3- enable homegateway button (via iot server section) <br/>
