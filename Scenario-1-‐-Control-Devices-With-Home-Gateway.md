@@ -5,8 +5,8 @@
 #### 🛠 Components: home gateway, four devices, one smartphone
 
 ##### 📝 Procedure: 
-1- Connect Devices with fastethernet <br/>
-2- enable dhcp on every device (via config menu) <br/>
-3- enable homegateway button (via iot server section) <br/>
-4- connect a phone to homegateway with copying the ssid from wireless <br/>
-5- check connection from iot monitor in phone <br/>
+* 1- Connect Devices with fastethernet <br/>
+* 2- enable dhcp on every device (via config menu) <br/>
+* 3- enable homegateway button (via iot server section) <br/>
+* 4- connect a phone to homegateway with copying the ssid from wireless <br/>
+* 5- check connection from iot monitor in phone <br/>
