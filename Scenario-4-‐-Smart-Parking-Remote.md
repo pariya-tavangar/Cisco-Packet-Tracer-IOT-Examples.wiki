@@ -8,13 +8,13 @@
 
 ##### 📝 Procedure :
 
-1- Connect Devices with fastethernet or wireless
-2- Enable dhcp on every device | device> config> settings
-3- Enable homegateway option on devices | device> config> settings> Iot server
-4- Connect the laptop to home gateway with copying the SSID
-5- Set conditions | phone> Iot monitor> conditions> add
-condition1 : if card reader id == 1001 then set card reader valid
-condition2 : if card reader status == valid then set garadge status true
-condition3 : if motion detector on is true then set garage status false
-
+1- Connect Devices with fastethernet or wireless <br/>
+2- Enable dhcp on every device | device> config> settings <br/>
+3- Enable homegateway option on devices | device> config> settings> Iot server <br/>
+4- Connect the laptop to home gateway with copying the SSID <br/>
+5- Set conditions | phone> Iot monitor> conditions> add <br/>
+condition1 : if card reader id == 1001 then set card reader valid <br/>
+condition2 : if card reader status == valid then set garadge status true <br/>
+condition3 : if motion detector on is true then set garage status false <br/>
+<br/>
 6- Test RFID reader and motion detector | alt + click
